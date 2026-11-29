@@ -15,7 +15,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @GitHoobar, proofs/Erdos7.erdos_7.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/5353
--/#
+-/
 
 /-! A conditional construction for the odd covering systems problem. -/
 

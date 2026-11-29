@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @YutaViriato, proofs/Green14.W_3_13.R1.H2.R1.H2.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/46498
--/#
+-/
 
 /-!
 # Left-endpoint obstruction with 75,76,78..83 all blue

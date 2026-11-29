@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @desenyon, proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/4929
 - @Ciphore, proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/4929
--/#
+-/
 
 /-
 A specialized proof of Borwein's known irrationality theorem for q = 2.

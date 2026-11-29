@@ -21,7 +21,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @justusklocke-cloud, proofs/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H1.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/30134
--/#
+-/
 
 /-!
 Choose one nontrivial Sylow orbit inside each ambient orbit. The centralizer

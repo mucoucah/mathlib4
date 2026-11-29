@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @luciusacarr, proofs/Erdos107.variants.su_bound.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/5317
--/#
+-/
 
 /-! # The Erdős–Szekeres cups-caps theorem (existence form)
 

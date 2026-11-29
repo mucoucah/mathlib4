@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ivillar, proofs/Erdos94.erdos_94.variants.regular_ngon.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/6591
--/#
+-/
 
 -- Step Erdos94.erdos_94.variants.regular_ngon.R1.H1: hypothesis H1 of reduction Erdos94.erdos_94.variants.regular_ngon.R1
 -- Credit: @ivillar

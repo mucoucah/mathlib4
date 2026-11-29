@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @ldy985, proofs/Erdos890.erdos_890.parts.b.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/9792
 - @dwilfand-sys, proofs/Erdos890.erdos_890.parts.b.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/9792
--/#
+-/
 
 /-!
 The proof of Chebyshev's asymptotic below is the checked port in

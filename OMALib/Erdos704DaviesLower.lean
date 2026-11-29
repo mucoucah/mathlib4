@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ignacio-rocco, proofs/Erdos704.erdos_704.variants.davies_lower.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/39845
--/#
+-/
 
 /-!
 Proof of `Erdos704.erdos_704.variants.davies_lower.R1.H1.R1.H2` (Davies's averaged arcsine

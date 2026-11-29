@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Albin0903, proofs/Arxiv.0805.3777.isGenericRank_three_odd.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/21450
--/#
+-/
 
 -- Step Arxiv.0805.3777.isGenericRank_three_odd.R1.H2: hypothesis H2 of reduction Arxiv.0805.3777.isGenericRank_three_odd.R1
 -- Credit: @Albin0903

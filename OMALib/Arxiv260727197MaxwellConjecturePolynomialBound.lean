@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @lukmon15, proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/77434
--/#
+-/
 
 /-!
 A polynomial interpolation count gives a finite upper bound on sample sizes.

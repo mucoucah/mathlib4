@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @insert, proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/3735
 - @marcusbuffett, proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/3735
--/#
+-/
 
 /-!
 The van Emde Boas–Kruyswijk–Meshulam bound on the Davenport constant.

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @VestigeClub, proofs/Erdos835.johnson_chromaticNumber.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/10320
--/#
+-/
 
 /-! Incidence counts for two block families, followed by inclusion-exclusion on a fixed trace. -/
 

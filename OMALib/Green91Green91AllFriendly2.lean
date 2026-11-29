@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @luciusacarr, proofs/Green91.green_91.variants.all_friendly.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/27426
--/#
+-/
 
 /-! Deleting the last vertex of `G(n + 1, 1/2)` gives `G(n, 1/2)`. Every graph on `Fin n` has
 probability `2 ^ (-(n choose 2))`, and a graph on `Fin (n + 1)` is the same thing as a graph on

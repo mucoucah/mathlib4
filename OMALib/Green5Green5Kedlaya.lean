@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @luciusacarr, proofs/Green5.green_5.variants.kedlaya.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/10606
--/#
+-/
 
 /-!
 Kedlaya's product-free coset construction: for any proper subgroup `H < Q` of index `m`,

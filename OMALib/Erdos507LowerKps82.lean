@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @dk8827, proofs/Erdos507.erdos_507.variants.lower_kps82.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/4093
--/#
+-/
 
 /-! A finite version of the weighted argument of Verstraete and Wilson
 (Independent sets in hypergraphs, arXiv:2409.19908), specialized to triples.

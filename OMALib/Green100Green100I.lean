@@ -11,7 +11,7 @@ CREDIT:
 - @marcusbuffett, proofs/Green100.green_100.parts.i.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/4557
 - If this file adapts openai/math Lean, retain that paper title,
   repo path, and Apache-2.0 license (notice retained in the source).
--/#
+-/
 
 /-! Adapted from OpenAI, openai/math, OddKaplansky at
 adc7f1241b42e322a6451854ab7e4b4c146bf78a, used under Apache-2.0.

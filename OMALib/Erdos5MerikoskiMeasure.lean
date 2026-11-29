@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @arindale, proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/28476
--/#
+-/
 
 open Real
 

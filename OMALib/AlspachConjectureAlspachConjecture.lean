@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @IsCycleDecomposition, proofs/AlspachConjecture.alspach_conjecture.R1.H3.R1.H4.R1.H4.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/72036
 - @aliuyar1234, proofs/AlspachConjecture.alspach_conjecture.R1.H3.R1.H4.R1.H4.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/72036
--/#
+-/
 
 /-! Ancestor lists with at most one Hamilton cycle. -/
 

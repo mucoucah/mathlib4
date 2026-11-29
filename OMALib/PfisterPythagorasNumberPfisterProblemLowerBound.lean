@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @luciusacarr, proofs/PfisterPythagorasNumber.pfister_problem.variants.lower_bound.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/10556
--/#
+-/
 
 /-!
 # Cassels (1964) 实有理函数域添变量平方和下界定理的精简形式化证明

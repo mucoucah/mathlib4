@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @PanPapag, proofs/Erdos1162.erdos_1162.variants.pyber.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/5373
--/#
+-/
 
 /-!
 For Ming Kao's Pyber reduction (PR 4676).

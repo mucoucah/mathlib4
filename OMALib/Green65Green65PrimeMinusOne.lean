@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Pawnpusher1245, proofs/Green65.green_65.variants.prime_minus_one.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/47444
--/#
+-/
 
 -- Step Green65.green_65.variants.prime_minus_one.R1.H1: hypothesis H1 of reduction Green65.green_65.variants.prime_minus_one.R1
 -- Credit: @Pawnpusher1245

@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @ldy985, proofs/Erdos30.erdos_30.variants.isEquivalent_sqrt.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/1317
 - @marcusbuffett, proofs/Erdos30.erdos_30.variants.isEquivalent_sqrt.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/1317
--/#
+-/
 
 -- This step is the lower bound already proved by @ldy985 in
 -- proofs/Erdos30.erdos_30.variants.isEquivalent_sqrt.lean. The step checker

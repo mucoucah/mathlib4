@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @kimihiro64, proofs/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R2.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/56177
 - @fullstackzach, proofs/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R2.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/56177
--/#
+-/
 
 -- Port: identical statement ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H1.R1.H1, from proofs/ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H1.R1.H1.lean
 import Mathlib

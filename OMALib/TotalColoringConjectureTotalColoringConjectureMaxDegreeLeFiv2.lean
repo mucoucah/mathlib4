@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @koolkao, proofs/TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/59342
 - @shunendo181-boop, proofs/TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/59342
--/#
+-/
 
 -- Step TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five.R2.H1: hypothesis H1 of reduction TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five.R2
 -- The Rosenfeld–Vijayaditya total colouring below (namespace `OMA.TotalC3`) is the merged proof of

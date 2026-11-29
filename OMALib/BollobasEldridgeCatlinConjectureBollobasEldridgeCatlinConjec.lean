@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @carterleffen, proofs/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/47505
--/#
+-/
 
 /-!
 # Proof of BEC.R1.H1 (Aigner–Brandt 1993) via Fan–Kierstead (1996)

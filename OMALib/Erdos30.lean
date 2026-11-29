@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @PrimordialAA, proofs/Erdos30.erdos_30.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/47362
--/#
+-/
 
 /-!
 # Distribution bound for perfect difference sets (step H2 of Erdos30.erdos_30.R1.H2.R1)

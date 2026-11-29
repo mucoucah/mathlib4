@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @akhtyamovpavel, proofs/RamseyNumbers.ramsey_number_five_five_upper_bound.R1.H3.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/70390
--/#
+-/
 
 /-! Elementary combinatorial proof of Angeltveit–McKay Lemma 5.2 (`R(5,5) <= 46`, R1.H3.R1.H2). -/
 

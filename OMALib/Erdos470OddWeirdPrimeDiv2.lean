@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Ciphore, proofs/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/24318
--/#
+-/
 
 /-!
 Proof of Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1.

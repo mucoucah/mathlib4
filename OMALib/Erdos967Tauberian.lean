@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @Genbox, proofs/Erdos967.erdos_967.variants.tauberian.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3736
 - @marcusbuffett, proofs/Erdos967.erdos_967.variants.tauberian.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3736
--/#
+-/
 
 /-! Character cancellation under a reciprocal-summability assumption. Summand formulas adapted from @Genbox. -/
 namespace Cancellation967

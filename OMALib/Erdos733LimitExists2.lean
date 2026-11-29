@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Genbox, proofs/Erdos733.erdos_733.variants.limit_exists.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/6329
--/#
+-/
 
 /-! Adding a point outside every old line preserves the sequence up to new 2-point lines. -/
 

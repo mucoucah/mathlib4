@@ -11,7 +11,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @jiyongparkphysics, proofs/Arxiv.1601.03081.crystals_components_unique.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/29886
--/#
+-/
 
 namespace OMA.CrystalFinite
 

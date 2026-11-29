@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ivillar, proofs/Erdos835.erdos_835.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/12498
--/#
+-/
 
 open Finset
 namespace F2E835

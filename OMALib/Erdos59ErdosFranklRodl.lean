@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @db434, proofs/Erdos59.erdos_59.variants.erdos_frankl_rodl.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/13533
--/#
+-/
 
 /-! Rectangle templates and one-sided cut counting for the Erdős–Frankl–Rödl reduction. -/
 

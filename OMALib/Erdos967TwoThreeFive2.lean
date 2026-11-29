@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @JamesSlash, proofs/Erdos967.erdos_967.variants.two_three_five.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/48690
--/#
+-/
 
 /-!
 # Step H2 of Erdos967.erdos_967.variants.two_three_five.R1

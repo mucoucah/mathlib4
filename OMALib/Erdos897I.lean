@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @avivorly, proofs/Erdos897.erdos_897.variants.parts.i.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/38109
--/#
+-/
 
 /-! A square identity controls the drop of the first difference. Summing two
 consecutive differences on a dyadic interval then bounds its negative part. -/

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Genbox, proofs/Erdos366.erdos_366.variants.weaker.R2.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/42530
--/#
+-/
 
 namespace CubicFactorization
 

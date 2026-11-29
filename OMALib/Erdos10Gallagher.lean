@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @marcusbuffett, proofs/Erdos10.erdos_10.variants.gallagher.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/43037
 - @SystemSculpt, proofs/Erdos10.erdos_10.variants.gallagher.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/43037
--/#
+-/
 
 -- Step Erdos10.erdos_10.variants.gallagher.R2.H2: its statement is word for word that of Erdos10.erdos_10.variants.gallagher.R1.H1,
 -- whose merged proof (proofs/Erdos10.erdos_10.variants.gallagher.R1.H1.lean) is reused here unchanged except for the import and the target.

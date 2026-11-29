@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Salofe, proofs/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/5471
--/#
+-/
 
 /-!
 # Step H1 of the reduction Erdos40.erdos_40.variants.weaker.R1.H2.R1

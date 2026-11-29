@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @arielTROY, proofs/Erdos78.erdos_78.variants.cohen.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/4988
--/#
+-/
 
 /-!
 Step `Erdos78.erdos_78.variants.cohen.R1.H2`: reading the unary list length and sorting two binary

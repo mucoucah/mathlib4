@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ivillar, proofs/Arxiv.2107.12475.CollatzLike.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/13086
--/#
+-/
 
 /-! Since `2` has order `162` modulo `3 ^ 5 = 243`, the five lowest ternary digits of `2 ^ n`
 depend only on `n % 162`; outside the sixteen listed classes one of them is `2` (a finite table). -/

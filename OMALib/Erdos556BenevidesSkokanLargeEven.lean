@@ -14,7 +14,7 @@ CREDIT:
 - @steveDOTdigital, proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H3.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/66315
 - @tgg6956g2z-bot, proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H3.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/66315
 - @jackpohladai, proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H3.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/66315
--/#
+-/
 
 /-!
 # Unbalanced EC3 absorption: the exact R1.H3 statement

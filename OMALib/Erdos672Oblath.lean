@@ -11,7 +11,7 @@ CREDIT:
 - @hananzlt, proofs/Erdos672.erdos_672.variants.oblath.R1.H4.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/6478
 - @mudkjp, proofs/Erdos672.erdos_672.variants.oblath.R1.H4.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/6478
 - @nijv, proofs/Erdos672.erdos_672.variants.oblath.R1.H4.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/6478
--/#
+-/
 
 /-!
 # Integer fifth powers in arithmetic progression: exact Obláth H1

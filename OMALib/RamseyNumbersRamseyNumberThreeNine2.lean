@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @VinnyMo, proofs/RamseyNumbers.ramsey_number_three_nine.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/1435
--/#
+-/
 
 /-! Kalbfleisch’s 35-vertex graph, from Brendan McKay’s combinatorial data
 collection, https://users.cecs.anu.edu.au/~bdm/data/r39_35.g6 (CC BY 4.0).

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @marcusbuffett, proofs/Green75.green_75.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/28959
--/#
+-/
 
 -- Step Green75.green_75.R1.H1: hypothesis H1 of reduction Green75.green_75.R1
 -- Credit: @marcusbuffett

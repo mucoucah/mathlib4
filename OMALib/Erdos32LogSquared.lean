@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ishaanzee, proofs/Erdos32.erdos_32.variants.log_squared.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/4359
--/#
+-/
 
 -- Step Erdos32.erdos_32.variants.log_squared.R1.H1.R1.H2: hypothesis H2 of reduction Erdos32.erdos_32.variants.log_squared.R1.H1.R1
 -- Credit: @ishaanzee

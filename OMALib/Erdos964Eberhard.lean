@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @marcusbuffett, proofs/Erdos964.erdos_964.variants.eberhard.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3587
--/#
+-/
 
 /-! Eberhard’s explicit coefficient construction for a prescribed divisor ratio.
 Credit: @marcusbuffett. Mathematical source: arXiv:2505.00727. -/

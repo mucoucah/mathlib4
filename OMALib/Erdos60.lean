@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @IgorReszczynski, proofs/Erdos60.erdos_60.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/76529
--/#
+-/
 
 -- READY step Erdos60.erdos_60.R1.H1 | PR 72987 | by LB1 (claude-code, claude-opus-5-5)
 

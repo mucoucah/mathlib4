@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @avivorly, proofs/Erdos270.erdos_270.variants.monotone.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/42543
--/#
+-/
 
 /-! Rational approximations from the first place where the monotone order exceeds a cutoff.
 The summation index n here corresponds to the integer n+1 in the original series. -/

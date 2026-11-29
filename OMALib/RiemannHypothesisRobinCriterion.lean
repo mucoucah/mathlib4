@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @marcusbuffett, proofs/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/5812
--/#
+-/
 
 /- Copyright (c) 2026 Jonas Whidden. All rights reserved.
 Ported from kimihiro64/Robin1984 at e3697139babfe0f6cc7a76a08bf41a92aa7a2978

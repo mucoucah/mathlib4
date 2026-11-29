@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @aliuyar1234, proofs/Arxiv.2605.02731.dean_conjecture.variants.six_le.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/43067
--/#
+-/
 
 open Finset
 section M0

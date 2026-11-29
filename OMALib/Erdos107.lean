@@ -11,7 +11,7 @@ CREDIT:
 - @Genbox, proofs/Erdos107.erdos_107.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/1363
 - @ihateSAS, proofs/Erdos107.erdos_107.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/1363
 - @VinnyMo, proofs/Erdos107.erdos_107.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/1363
--/#
+-/
 
 /-!
 The formalization below is by @Genbox (open-math-agents #1086).

@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @adammcarter, proofs/Erdos78.erdos_78.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/28055
 - @vincentkoc, proofs/Erdos78.erdos_78.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/28055
--/#
+-/
 
 -- Step Erdos78.erdos_78.R1.H3: hypothesis H3 of reduction Erdos78.erdos_78.R1
 -- Credit: @vincentkoc

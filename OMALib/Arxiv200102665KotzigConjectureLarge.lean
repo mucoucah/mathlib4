@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @mattdorman, proofs/Arxiv.2001.02665.kotzig_conjecture_large.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/11431
--/#
+-/
 
 /-!
 Deterministic rainbow embedding of large Case C trees into the near-distance coloured complete

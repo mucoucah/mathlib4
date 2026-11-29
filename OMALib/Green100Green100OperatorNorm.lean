@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @volskew90, proofs/Green100.green_100.variants.operator_norm.R1.H3.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/70350
--/#
+-/
 
 /-!
 证明目标：被有限维酉矩阵模型在算子范数下控制的群表示，可通过一个直接有限（directly finite）的 C*-代数进行因子分解。

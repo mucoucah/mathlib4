@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @LordMike, proofs/CramerConjecture.cramer_conjecture.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/17646
--/#
+-/
 
 -- Credit: @LordMike
 

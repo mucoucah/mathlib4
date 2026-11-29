@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @hyprspacecoyote, proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/8329
--/#
+-/
 
 -- Step SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast.R1.H1.R1.H1:
 -- every class of K_2(C(x, y))/2 is a single symbol (Artin's theorem for p = 2).

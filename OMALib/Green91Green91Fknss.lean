@@ -19,7 +19,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @justusklocke-cloud, proofs/Green91.green_91.variants.fknss.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/28628
--/#
+-/
 
 /-! A direct Hoeffding-and-union-bound formalization of Lemma 2.1 in
 Ferber--Kwan--Narayanan--Sah--Sawhney, https://arxiv.org/html/2105.13337. -/

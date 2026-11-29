@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @steveDOTdigital, proofs/RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H3.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/16382
--/#
+-/
 
 /-! Exclude an eight-vertex counterexample by checking one-vertex extensions. Stop extending a representative as soon as it contains one of the 25 induced obstructions. -/
 open SimpleGraph Finset

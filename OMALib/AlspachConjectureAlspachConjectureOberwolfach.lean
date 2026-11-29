@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @linche89, proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/27901
--/#
+-/
 
 namespace OMA.Proof_AlspachConjecture_oberwolfach_R1_H1
 

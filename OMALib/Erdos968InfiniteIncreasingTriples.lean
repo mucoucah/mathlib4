@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @insert, proofs/Erdos968.erdos_968.variants.infinite_increasingTriples.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/28713
 - @yhay81, proofs/Erdos968.erdos_968.variants.infinite_increasingTriples.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/28713
--/#
+-/
 
 /-!
 # Isolated Reduced Residue Class (`Erdos968.R2.H1`)

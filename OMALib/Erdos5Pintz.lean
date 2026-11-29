@@ -11,7 +11,7 @@ CREDIT:
 - @marcusbuffett, proofs/Erdos5.erdos_5.variants.pintz.R2.H1.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/51727
 - @nil-commits, proofs/Erdos5.erdos_5.variants.pintz.R2.H1.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/51727
 - @b-ionut-r, proofs/Erdos5.erdos_5.variants.pintz.R2.H1.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/51727
--/#
+-/
 
 /-!
 # From primitive character sums to arithmetic progression errors

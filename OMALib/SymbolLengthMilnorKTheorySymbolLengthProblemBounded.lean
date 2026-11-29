@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @hyprspacecoyote, proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/36729
--/#
+-/
 
 /-!
 Step H2 of reduction SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded.R1:

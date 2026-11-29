@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @avivorly, proofs/Erdos542.erdos_542.variants.one_add_little_o.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/42389
--/#
+-/
 
 /-!
 A finite-prime localization of reciprocal-weight LCM packings.

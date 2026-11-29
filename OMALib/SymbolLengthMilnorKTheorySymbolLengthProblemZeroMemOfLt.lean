@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @hyprspacecoyote, proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/10131
--/#
+-/
 
 -- Step SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt.R1.H2.R1.H1:
 -- K_{m+1}(C(x_1, ..., x_m))/2 = 0 (proved here for every m, the step asks m >= 3).

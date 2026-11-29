@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @sovrana, proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R1.H2.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/36391
--/#
+-/
 
 -- Step Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R1.H2.R1.H2.R1.H2: hypothesis H2 of reduction Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R1.H2.R1.H2.R1
 -- Credit: @sovrana

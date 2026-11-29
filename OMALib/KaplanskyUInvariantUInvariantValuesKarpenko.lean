@@ -13,7 +13,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @fullstackzach, proofs/KaplanskyUInvariant.u_invariant_values.variants.karpenko.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/44245
--/#
+-/
 
 /-!
 # Proof of `KaplanskyUInvariant.u_invariant_values.variants.karpenko.R2.H1`

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @marcusbuffett, proofs/Kourovka.19.25.kourovka_19_25.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3445
--/#
+-/
 
 /-! The affine-line group in the counterexample of van Doorn, Judin, Monticone
 and Morrison. We count its orders, and those of the two other factors, before

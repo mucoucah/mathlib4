@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Salofe, proofs/Erdos307.erdos_307.variants.coprime_one_notMem.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/5435
--/#
+-/
 
 /-!
 # Step H2 of the reduction Erdos307.erdos_307.variants.coprime_one_notMem.R1

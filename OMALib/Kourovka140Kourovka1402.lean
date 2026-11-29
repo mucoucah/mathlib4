@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @witeg4, proofs/Kourovka.1.40.kourovka_1_40.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/30585
--/#
+-/
 
 /-! A product of a normal nilpotent subgroup and a normal Engel subgroup is Engel.
 Repeated commutators descend through the finite lower central series of the first factor. -/

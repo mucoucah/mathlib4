@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @Genbox, proofs/Erdos813.erdos_813.variants.erdos_hajnal.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/6556
 - @marcusbuffett, proofs/Erdos813.erdos_813.variants.erdos_hajnal.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/6556
--/#
+-/
 
 /-! The core of this file is the proof merged in open-math-agents for
 Erdos813.erdos_813.variants.lower (proofs/Erdos813.erdos_813.variants.lower.lean, pull request

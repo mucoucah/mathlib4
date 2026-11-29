@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @Ciphore, proofs/Green17.green_17.variants.exponential.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/13942
 - @emb, proofs/Green17.green_17.variants.exponential.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/13942
--/#
+-/
 
 /-! Product construction for restricted-progression-free sets in finite-vector-space blocks. -/
 

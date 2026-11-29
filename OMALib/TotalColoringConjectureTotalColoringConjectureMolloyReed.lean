@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @grp06, proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/27469
--/#
+-/
 
 /-
 Vizing (1964). Formal proof by Juan Pablo Traverso Gianini, copyright 2026.

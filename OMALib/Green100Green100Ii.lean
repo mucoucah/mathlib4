@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @zzzfu411, proofs/Green100.green_100.parts.ii.R1.H2.R1.H2.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/21819
--/#
+-/
 
 /-!
 # Proof of Green100.green_100.parts.ii.R1.H2.R1.H2.R1.H2.R1.H1

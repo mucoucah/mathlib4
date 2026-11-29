@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @marcusbuffett, proofs/RiemannHypothesis.beurling_nyman_criterion.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/4981
--/#
+-/
 
 /-
 Copyright (c) 2026 Qamar Munawer. All rights reserved.

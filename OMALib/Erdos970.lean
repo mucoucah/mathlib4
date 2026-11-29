@@ -11,7 +11,7 @@ CREDIT:
 - @fullstackzach, proofs/erdos-970.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/72888
 - If this file adapts openai/math Lean, retain that paper title,
   repo path, and Apache-2.0 license (notice retained in the source).
--/#
+-/
 
 -- Port: Selberg-sieve survivor bound cutoffSurvivors_le_uniform_log from proofs/Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H1.R1.H1.lean
 -- Sieve code derived from openai/math (license Apache-2.0, https://github.com/openai/math).

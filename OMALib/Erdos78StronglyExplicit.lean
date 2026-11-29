@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @adammcarter, proofs/Erdos78.erdos_78.variants.strongly_explicit.R1.H1.R2.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/1949
--/#
+-/
 
 -- Proof of step H3 of the range avoidance split (single file).
 

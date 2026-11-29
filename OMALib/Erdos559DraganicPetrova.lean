@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @cons, proofs/Erdos559.erdos_559.variants.draganic_petrova.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/7614
 - @mattdorman, proofs/Erdos559.erdos_559.variants.draganic_petrova.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/7614
--/#
+-/
 
 /-!
 Tree-decomposition to bounded-degree tree-partition conversion for subcubic graphs

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @akhtyamovpavel, proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/38966
--/#
+-/
 
 /-! Proof of Mackey's nonexistence of SRG(165, 82, 40, 41) for R(6,6) R1.H3. -/
 

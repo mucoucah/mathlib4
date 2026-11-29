@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @hyprspacecoyote, proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/30083
 - @mattdorman, proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/30083
--/#
+-/
 
 -- Step SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two.R1.H2.R1.H2: hypothesis H2 of reduction SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two.R1.H2.R1
 -- Credit: @hyprspacecoyote (the merged proof of SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two.R1.H1)

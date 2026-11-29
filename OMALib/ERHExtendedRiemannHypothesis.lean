@@ -36,7 +36,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @STARDUSTLC666, proofs/ERH.extended_riemann_hypothesis.R1.H2.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/49242
 - @deepqntm, proofs/ERH.extended_riemann_hypothesis.R1.H2.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/49242
--/#
+-/
 
 -- Credit: @deepqntm (uniform Taylor remainder via zero-Stirling functional-equation conjugation & Phragmén-Lindelöf)
 -- Reuses the Hecke theta continuation (`OMA.ThetaAux`..`OMA.CompletedNumerator`) from merged `proofs/ERH.extended_riemann_hypothesis.R3.H2.R1.H1.lean` (@STARDUSTLC666).

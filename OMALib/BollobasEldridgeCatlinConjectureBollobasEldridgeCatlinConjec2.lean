@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Jakeybakeypants, proofs/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/53847
--/#
+-/
 
 /-!
 # Proof of maxDegree_three_large_n.R1.H1 (Aigner-Brandt 1993) via Fan-Kierstead (1996)

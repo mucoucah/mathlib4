@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @marcusbuffett, proofs/Erdos19.erdos_19.variants.kahn.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/5394
--/#
+-/
 
 /-! Finite regularization of a linear hypergraph. At each round take two
 copies of the current hypergraph and join the two copies of every

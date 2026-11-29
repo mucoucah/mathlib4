@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @kumagi, proofs/Erdos940.erdos_940.variants.large_integers.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/48741
--/#
+-/
 
 -- Credit: @kumagi
 

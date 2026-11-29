@@ -21,7 +21,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @steveDOTdigital, proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/20131
 - @MattGaiser, proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/20131
--/#
+-/
 
 /-!
 # Primitive divisors of positive Pell powers

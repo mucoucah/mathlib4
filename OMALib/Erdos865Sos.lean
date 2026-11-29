@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @LordMike, proofs/Erdos865.erdos_865.variants.sos.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/24110
 - @mrricky22, proofs/Erdos865.erdos_865.variants.sos.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/24110
--/#
+-/
 
 -- Credit: @LordMike
 -- The proof of the bound 8 |A| ≤ 5 N + 53 for triple-free sets (everything in namespace E865Ci)

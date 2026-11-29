@@ -18,7 +18,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Ciphore, proofs/Green14.green_14_quadratic.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/21725
--/#
+-/
 
 namespace OMA.Hunter
 

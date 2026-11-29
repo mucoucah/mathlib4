@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @tsalderton-source, proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/39836
--/#
+-/
 
 /-! Step Green14.W_3_16.R2.H1.R1.H2.R1.H3.
 A reflection-symmetric colouring on 233 points must contain a red 3-term

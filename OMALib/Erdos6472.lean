@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @tobygodat, proofs/Erdos647.erdos_647.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/5291
--/#
+-/
 
 /-!
 # A sharp divisor bound for the first reduction of Erdős problem 647

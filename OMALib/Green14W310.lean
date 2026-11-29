@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @MrSeizy, proofs/Green14.W_3_10.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/1927
--/#
+-/
 
 -- Credit: @MrSeizy
 /-! The mask search and its soundness proof are adapted from Vincent T. Mossman's

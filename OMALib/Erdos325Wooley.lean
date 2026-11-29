@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @justusklocke-cloud, proofs/Erdos325.erdos_325.variants.wooley.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/25008
--/#
+-/
 
 /-! Fixed-power smooth numbers have positive lower density. Chebyshev bounds
 and Abel summation give positive reciprocal weight in a prime band. A

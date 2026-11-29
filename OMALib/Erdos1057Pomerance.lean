@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @chris01-dev, proofs/Erdos1057.erdos_1057.variants.pomerance.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/13190
--/#
+-/
 
 -- Step H1 of the reduction Erdos1057.erdos_1057.variants.pomerance.R1: the sharp upper bound
 -- C(x) <= x / L(x)^(1 - eps) for the number of Carmichael numbers up to x, where

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ivillar, proofs/Arxiv.2507.17780.tx_graffiti_conjecture_1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3144
--/#
+-/
 
 -- Step Arxiv.2507.17780.tx_graffiti_conjecture_1.R1.H2: hypothesis H2 of reduction Arxiv.2507.17780.tx_graffiti_conjecture_1.R1
 -- Credit: @ivillar

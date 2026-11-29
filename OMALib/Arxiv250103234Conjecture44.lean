@@ -11,7 +11,7 @@ CREDIT:
 - @LordMike, proofs/Arxiv.2501.03234.conjecture_4_4.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/27960
 - @sebastianbachmaier, proofs/Arxiv.2501.03234.conjecture_4_4.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/27960
 - @MattGaiser, proofs/Arxiv.2501.03234.conjecture_4_4.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/27960
--/#
+-/
 
 /-!
 Independent proof of the analytic step of the theta-sum growth reduction.

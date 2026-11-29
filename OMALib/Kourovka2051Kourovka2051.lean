@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ivillar, proofs/Kourovka.20.51.kourovka_20_51.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/6620
--/#
+-/
 
 -- Step Kourovka.20.51.kourovka_20_51.R1.H2: hypothesis H2 of reduction Kourovka.20.51.kourovka_20_51.R1
 -- Credit: @ivillar

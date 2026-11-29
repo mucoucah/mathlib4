@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @LiJiaHua1024, proofs/Arxiv.2607.27197.maxwell_conjecture.variants.three_charges.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/18743
--/#
+-/
 
 /-!
 # Collinear three-charge Maxwell bound (`H2`)

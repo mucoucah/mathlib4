@@ -14,7 +14,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @Saad-Mahmud, proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.lean on https://github.com/lefttosolve2/open-math-agents/pull/65808
 - @insert, proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.lean on https://github.com/lefttosolve2/open-math-agents/pull/65808
--/#
+-/
 
 /-!
 # Odd primitive abundant numbers below 10^21 with 13 prime factors and v_5(n) = 6

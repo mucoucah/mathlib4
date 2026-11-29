@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @TheWaler, proofs/Erdos647.erdos_647.variants.infinite.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/6278
--/#
+-/
 
 theorem two_mul_divisor_count_le {j : ℕ} (hj : 0 < j) :
     2 * j.divisors.card ≤ j + 2 := by

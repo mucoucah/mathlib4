@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @JaviSoto, proofs/Erdos976.erdos_976.variants.tenenbaum.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/12593
--/#
+-/
 
 /-! Tenenbaum’s root-count estimate for a dyadic band of moduli. The coefficient mean
 is Landau’s ideal-count asymptotic multiplied by an absolutely convergent Euler correction.

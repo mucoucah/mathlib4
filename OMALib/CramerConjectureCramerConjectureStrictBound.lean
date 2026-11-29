@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @dogaozden, proofs/CramerConjecture.cramer_conjecture.variants.strict_bound.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/71747
--/#
+-/
 
 -- Step CramerConjecture.cramer_conjecture.variants.strict_bound.R1.H1: hypothesis H1 of reduction CramerConjecture.cramer_conjecture.variants.strict_bound.R1
 -- Credit: @dogaozden

@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @gdyan2022, proofs/Green91.green_91.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/68149
 - @ivillar, proofs/Green91.green_91.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/68149
--/#
+-/
 
 /-! Step H2 of reduction Green91.green_91.R1.H1.R1 (odd orders).
 

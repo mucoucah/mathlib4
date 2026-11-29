@@ -12,7 +12,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @iLc0, proofs/Erdos147.erdos_147.variants.cubic.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/3725
--/#
+-/
 
 /-!
 # Étape `H1` de la réduction R1 d'Erdős 147 (variante cubique)

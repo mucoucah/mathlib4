@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @minimumnz, proofs/Green97.green_97.variants.simkin.R2.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/12951
--/#
+-/
 
 /-!
 Proof of `Green97.green_97.variants.simkin.R2.H3` via an explicit 8-fold symmetric

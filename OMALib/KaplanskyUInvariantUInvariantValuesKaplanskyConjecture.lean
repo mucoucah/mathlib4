@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @rgoldman73-dev, proofs/KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/14476
--/#
+-/
 
 /-!
 # Proof of `KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.H1`

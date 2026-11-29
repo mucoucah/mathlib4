@@ -12,7 +12,7 @@ CREDIT:
 - @A, proofs/Erdos125.erdos_125.variants.zero_density.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/13184
 - @hb, proofs/Erdos125.erdos_125.variants.zero_density.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/13184
 - @luciusacarr, proofs/Erdos125.erdos_125.variants.zero_density.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/13184
--/#
+-/
 
 -- Step Erdos125.erdos_125.variants.zero_density.R1.H2: hypothesis H2 of reduction Erdos125.erdos_125.variants.zero_density.R1
 -- Credit: @luciusacarr

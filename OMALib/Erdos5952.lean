@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @amp2600, proofs/Erdos595.erdos_595.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/25463
--/#
+-/
 
 /-!
 Realize the finite graph constraints simultaneously by taking germs along

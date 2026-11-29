@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @luciusacarr, proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/14105
--/#
+-/
 
 -- Step RiemannHypothesis.lagarias_criterion_rhs.R1.H3: hypothesis H3 of reduction RiemannHypothesis.lagarias_criterion_rhs.R1
 -- Credit: @luciusacarr

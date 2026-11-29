@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @minimumnz, proofs/Erdos490.erdos_490.variants.limit.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/16463
--/#
+-/
 
 open Finset Filter ArithmeticFunction
 

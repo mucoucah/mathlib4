@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @nijv, proofs/Green93.green_93.variants.bskk_large.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/38185
--/#
+-/
 
 /-!
 Elementary proof of the single-prime finite-field polynomial divisor-of-degree-`d` bound `H1`

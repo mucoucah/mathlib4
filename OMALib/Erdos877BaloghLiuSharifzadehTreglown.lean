@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @connoranderson, proofs/Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/17417
--/#
+-/
 
 /-! The Cameron–Erdős lower bound was formalized in open-math-agents PR #1324.
 This step reuses that proof to discharge the identical lower bound in reduction PR #13132.

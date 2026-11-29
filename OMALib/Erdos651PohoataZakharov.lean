@@ -10,7 +10,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 CREDIT:
 - @Genbox, proofs/Erdos651.erdos_651.variants.pohoata_zakharov.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3605
 - @marcusbuffett, proofs/Erdos651.erdos_651.variants.pohoata_zakharov.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3605
--/#
+-/
 
 /-!
 The projection lemmas are adapted from @Genbox, merged open-math-agents PR 657.

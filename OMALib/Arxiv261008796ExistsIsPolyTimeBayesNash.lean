@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @paynebrowning, proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/11310
--/#
+-/
 
 -- Step H3 of reduction R2.H2.R1: polynomial time is closed under `x ↦ (C x, P (x, C x))`.
 

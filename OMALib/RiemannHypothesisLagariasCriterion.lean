@@ -11,7 +11,7 @@ CREDIT:
 - @marcusbuffett, proofs/RiemannHypothesis.lagarias_criterion.R1.H2.R1.H1.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/22359
 - @nil-commits, proofs/RiemannHypothesis.lagarias_criterion.R1.H2.R1.H1.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/22359
 - @sturdy4days, proofs/RiemannHypothesis.lagarias_criterion.R1.H2.R1.H1.R1.H1.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/22359
--/#
+-/
 
 /-!
 # Nicolas's upper comparison between the finite Mertens product and the psi-error tail

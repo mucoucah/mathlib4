@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @PanPapag, proofs/Green46.green_46.variants.lower.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3423
--/#
+-/
 
 /-!
 The finite Euler-product estimates below are excerpted from OpenAI, LongGapsBetweenPrimes,

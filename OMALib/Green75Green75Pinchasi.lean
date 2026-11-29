@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @JaviSoto, proofs/Green75.green_75.variants.pinchasi.R1.H2.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/13628
--/#
+-/
 
 namespace G75sweep
 open Finset

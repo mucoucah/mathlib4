@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @heilcheng, proofs/Erdos1191.erdos_1191.parts.i.R3.H2.R2.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/77148
--/#
+-/
 
 -- Problem: Erdős Problem 1191 (i), reduction step R3.H2.R2.H1
 -- Credit: @heilcheng

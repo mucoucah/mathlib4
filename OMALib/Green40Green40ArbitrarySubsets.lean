@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @jared-jasinski, proofs/Green40.green_40.variants.arbitrary_subsets.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/3762
--/#
+-/
 
 /-! Proof of the one-step density bound for binary covering codes. -/
 

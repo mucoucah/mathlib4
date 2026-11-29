@@ -12,7 +12,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @KevinBigham, proofs/Erdos687.erdos_687.variants.iwaniec.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/16266
--/#
+-/
 
 -- Step Erdos687.erdos_687.variants.iwaniec.R2.H2: hypothesis H2 of reduction Erdos687.erdos_687.variants.iwaniec.R2
 -- Credit: @KevinBigham

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @LordMike, proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/10470
--/#
+-/
 
 -- Step H2 of the reduction Erdos820.erdos_820.variants.log_log_exponent.R1
 -- Credit: @LordMike

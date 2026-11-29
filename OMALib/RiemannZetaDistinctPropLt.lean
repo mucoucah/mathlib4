@@ -12,7 +12,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @PastaPastaPasta, proofs/riemannZeta.distinct_prop_lt.R1.H1.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/54012
--/#
+-/
 
 /-!
 # Stability rank-trace inequality with disjoint 3×3 pinching

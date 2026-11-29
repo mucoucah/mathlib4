@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @ishaanzee, proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/4324
--/#
+-/
 
 -- Step Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2: hypothesis H2 of reduction Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1
 -- Credit: @ishaanzee

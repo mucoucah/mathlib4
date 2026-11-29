@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @nijv, proofs/Green14.green_14_polynomial.R1.H3.lean on https://github.com/lefttosolve2/open-math-agents/pull/6547
--/#
+-/
 
 /-! # Fourier hitting lemma for long arithmetic progressions on the torus
 

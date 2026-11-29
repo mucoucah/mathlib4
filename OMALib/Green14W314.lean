@@ -12,7 +12,7 @@ CREDIT:
 - @nijv, proofs/Green14.W_3_14.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/64746
 - @sprajs, proofs/Green14.W_3_14.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/64746
 - @loopstudioapp, proofs/Green14.W_3_14.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/64746
--/#
+-/
 
 /-!
 # Kernel-checked colour search for this W(3,14) step

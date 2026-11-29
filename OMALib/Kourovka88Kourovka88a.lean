@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @mattdorman, proofs/Kourovka.8.8.kourovka_8_8a.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/37172
--/#
+-/
 
 /-!
 # Primitive roots in torsion-free Gromov-hyperbolic 2-generated quotients

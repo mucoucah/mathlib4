@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @Need17Bread, proofs/Erdos500.erdos_500.variants.turan_conjecture.R1.H1.lean on https://github.com/lefttosolve2/open-math-agents/pull/7936
--/#
+-/
 
 /-! Turán's construction lower bound `(5/9 - ε) * C(n, 3)` via complement counting. -/
 

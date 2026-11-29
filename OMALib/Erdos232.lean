@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @JamesSlash, proofs/Erdos23.erdos_23.R1.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/10895
--/#
+-/
 
 -- Step Erdos23.erdos_23.R1.H2: hypothesis H2 of reduction Erdos23.erdos_23.R1
 -- Credit: @JamesSlash. Averaging over all vertex sets S: for an edge uv, the map S -> S symmDiff {u} swaps the

@@ -9,7 +9,7 @@ Glue theorems (OMA.solution / main : OMA.R_*) are omitted; reusable lemmas kept.
 
 CREDIT:
 - @amp2600, proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H2.lean on https://github.com/lefttosolve2/open-math-agents/pull/29055
--/#
+-/
 
 /-!
 Multiplying the twist index by a square rescales the coordinates by the
